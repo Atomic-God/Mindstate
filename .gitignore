@@ -1,0 +1,175 @@
+# Dependencies
+node_modules/
+.yarn/
+.npm/
+.pnpm-debug.log*
+.yarn-integrity
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output/
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Gatsby files
+.cache/
+public/
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Local development
+.env.development
+.env.staging
+
+# API keys and sensitive data (never commit these)
+**/api-keys.json
+**/secrets.json
+**/credentials.json
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+
+# Testing
+coverage/
+test-results/
+playwright-report/
+
+# Sentry
+.sentryclirc
+
+# Analysis and monitoring
+.vercel
+.netlify
+
+# Therapeutic session data (user privacy)
+**/sessions/
+**/chat-logs/
+**/user-data/
+**/therapeutic-data/
+
+# Security sensitive files
+**/certificates/
+**/ssl/
+**/private-keys/
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Development tools
+.vite/
+
+# Backup files
+*.backup
+*.bak
+*.tmp
+
+# Lock files (choose one)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# MindState AGI specific
+public/sw.js
+public/manifest.json
+
+# Documentation builds
+docs/build/
+docs/.docusaurus/
+
+# Monaco Editor
+monaco-editor/
+
+# Remotion
+remotion.temp/
+remotion.render/
