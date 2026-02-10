@@ -131,7 +131,7 @@ const ChatInterface: React.FC = () => {
       <div className="flex items-center justify-between p-4 border-b border-deep-obsidian-700/50">
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-2">
-            <activeFramework?.icon className="w-5 h-5 text-therapeutic-400" />
+            {activeFramework?.icon && <activeFramework.icon className="w-5 h-5 text-therapeutic-400" />}
             <div>
               <h3 className="font-semibold text-deep-obsidian-100">
                 {currentSession?.title || 'Therapeutic Session'}
@@ -160,7 +160,7 @@ const ChatInterface: React.FC = () => {
               onClick={() => setShowFrameworkSelector(!showFrameworkSelector)}
               className="btn-ghost flex items-center gap-2"
             >
-              <activeFramework?.icon className="w-4 h-4" />
+              {activeFramework?.icon && <activeFramework.icon className="w-4 h-4" />}
               {activeFramework?.label}
             </button>
             

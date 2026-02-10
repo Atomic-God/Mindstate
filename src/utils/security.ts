@@ -172,7 +172,7 @@ export class SecurityManager {
   /**
    * Creates a secure hash of sensitive data
    */
-  createHash(data: string): string {
+  async createHash(data: string): Promise<string> {
     const encoder = new TextEncoder();
     const dataBuffer = encoder.encode(data);
     

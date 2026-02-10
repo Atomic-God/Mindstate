@@ -225,6 +225,7 @@ export class APIService {
           timestamp: new Date(),
           provider: provider.name,
           model: provider.model,
+          tokens: { input: 0, output: 0, total: 0 },
           responseTime
         }
       };
